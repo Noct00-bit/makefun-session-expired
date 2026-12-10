@@ -21,13 +21,18 @@ def validate(line: str) -> str:
     whitespace, and the bounty asks for exactly one line, so guard
     both invariants here: a future edit that breaks either one fails
     loudly at build time instead of producing an invalid entry.
+    Leading or trailing whitespace and control characters are also
+    rejected: they spend gate characters without reaching the judge
+    and could split the one line the judge is shown.
     """
     if not 1 <= len(line) <= 199:
         raise ValueError(f"line is {len(line)} characters, gate is 1-199")
     if not line.strip():
         raise ValueError("line must not be only whitespace")
-    if "\n" in line or "\r" in line:
-        raise ValueError("entry must be exactly one line")
+    if line != line.strip():
+        raise ValueError("line must not start or end with whitespace")
+    if any(ord(char) < 32 or ord(char) == 127 for char in line):
+        raise ValueError("entry must be exactly one line, no control characters")
     return line
 
 
