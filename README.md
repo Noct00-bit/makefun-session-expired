@@ -9,8 +9,8 @@ Version That Hurts": one line of at most 199 characters rewriting the
 "your session has expired, please log in again" notice as funny and as
 painful as possible.
 
-The line: the session dies mid-exam, but the exam timer does not — it
-stayed logged in.
+The line: the system logs you out "to protect your data" from the
+person finishing your work — you, at 11:58 p.m.
 
 ## Run
 

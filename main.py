@@ -2,16 +2,23 @@
 
 Writes the entry's one-line expired-session notice to ``entry.txt`` in
 the output directory (``MAKEFUN_OUTPUT_DIR``, default ``/output``).
-The line stages the cruelest version of the notice: the session dies
-mid-exam, but the exam timer does not. The setup is an ordinary
-login-screen moment, the turn is the clock that refuses to pause with
-you, and the punchline lands on the final words — the timer stayed
-logged in.
+The line stages the cruelest version of the notice: the system logs
+you out "for your protection" two minutes before midnight, and the
+threat it is protecting your data from is you, finishing your own
+work. The setup borrows the security notice's own language, the turn
+names the supposed attacker, and the punchline lands on the final
+words — you, at 11:58 p.m.
+
+This version replaces the mid-exam timer line after blind round 1
+ranked it 646 of 4,065, outside the 500-seat final heat.
 """
 
 import os
 
-LINE = "Your session expired mid-exam; the timer, however, stayed logged in."
+LINE = (
+    "Logged out to protect your data from the person finishing your "
+    "work: you, at 11:58 p.m."
+)
 
 
 def validate(line: str) -> str:
