@@ -9,8 +9,8 @@ Version That Hurts": one line of at most 199 characters rewriting the
 "your session has expired, please log in again" notice as funny and as
 painful as possible.
 
-The line: the system logs you out "to protect your data" from the
-person finishing your work — you, at 11:58 p.m.
+The line: the system logs you out "to protect your data" from you,
+at 11:58 p.m., one field from done.
 
 ## Run
 
